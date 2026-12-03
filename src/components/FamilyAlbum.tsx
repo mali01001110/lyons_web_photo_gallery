@@ -28,8 +28,6 @@ export const defaults: Photo[] = [
   { image: "/photos/photo-11.jpg", title: "Little explorer", note: "Discovering the world together." },
   { image: "/photos/photo-12.jpg", title: "Held close", note: "Safe in my arms." },
   { image: "/photos/photo-13.jpg", title: "Laughter", note: "The sound I love most." },
-  { image: "/photos/photo-14.jpg", title: "Hand in hand", note: "Walking forward together." },
-  { image: "/photos/photo-15.jpg", title: "Quiet moments", note: "The best kind of time." },
   { image: "/photos/photo-16.jpg", title: "Adventure", note: "Every day is new." },
   { image: "/photos/photo-17.jpg", title: "My little hero", note: "Brave and kind." },
   { image: "/photos/photo-18.jpg", title: "Growing up", note: "So fast, so precious." },
